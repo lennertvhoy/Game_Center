@@ -16,7 +16,8 @@ A beginner Cisco Packet Tracer lab that designs, patches, and configures a small
 
 ## Prerequisites
 
-- **Cisco Packet Tracer** (to open `Game_Center.pkt` and run CLI verification commands).
+- **Cisco Packet Tracer** (free to download with a Cisco Skills for All / NetAcad account) to open `Game_Center.pkt` and run CLI verification commands.
+- **No Packet Tracer installed?** You can still inspect every router and switch IOS configuration directly as plain text in `Configuratie/*.txt` without installing Packet Tracer.
 
 ## Network Topology
 

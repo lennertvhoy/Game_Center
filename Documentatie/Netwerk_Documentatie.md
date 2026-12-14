@@ -78,7 +78,10 @@ Volgens de opdracht moeten alle apparaten de volgende basisconfiguratie hebben:
 
 ## 5. Beveiligingsadvies (Extra)
 > [!IMPORTANT]
-> **Poorten sluiten**: Voor productie is het sterk aanbevolen om alle ongebruikte switchpoorten uit te schakelen (`shutdown`) en in een ongebruikt VLAN te plaatsen (bv. VLAN 999) om ongeautoriseerde toegang te voorkomen.
+> **Poorten sluiten**: Alle ongebruikte switchpoorten staan al uitgeschakeld (`shutdown`) in `Configuratie/*.txt`. Als volgende stap voor productie verplaats je die poorten ook naar een ongebruikt VLAN (bijvoorbeeld VLAN 999) om ongeautoriseerde toegang verder te beperken.
+
+> [!WARNING]
+> **Telnet is enkel voor dit labo**: Telnet verstuurt wachtwoorden en sessieverkeer in leesbare tekst (cleartext) over het netwerk. Schakel Telnet in productie uit en gebruik **SSHv2** (`transport input ssh` met RSA- of ECDSA-sleutels en `ip ssh version 2`).
 
 > [!CAUTION]
 > **Wachtwoorden**: De wachtwoorden in de configuratiebestanden zijn voorbeelden (vaak 'cisco' of 'class'). Verander deze onmiddellijk in een productieomgeving.
